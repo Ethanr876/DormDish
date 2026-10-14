@@ -4,6 +4,6 @@ DormDish is an interactive AI web app that teaches college students how to plan 
 - Ethan - project lead, UI shell, deployment
 - Alex - constraints form, meal builder, cost calculator
 - Hannah - sequencing activity, cook-along, doneness checks
-- [Name 4] - AI coach, grader, and safety prompts
+- Ty - AI coach, grader, and safety prompts
 ## Course
 Teach-a-Skill Tool team project, due Dec 11, 2026
